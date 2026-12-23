@@ -1,0 +1,22 @@
+# Generated build output
+**/build/
+**/Debug/
+**/Release/
+
+# Compiled files
+*.o
+*.obj
+*.a
+*.so
+*.dll
+*.exe
+*.elf
+*.map
+
+# IDE and workspace metadata
+.metadata/
+
+# Temporary files
+*.log
+*.tmp
+*.bak
